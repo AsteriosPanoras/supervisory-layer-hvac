@@ -4,7 +4,7 @@ Code, protocols, data and analyses of the paper
 
 > **Re-select or Learn? A Supervisory Layer for Rule-Based HVAC Control**
 > Asterios Panoras, Apostolos Tsiakalos, School of Informatics, Aristotle University of Thessaloniki.
-> NeurIPS 2026 Smart Buildings Challenge, paper track.
+> NeurIPS 2026 workshop, Smart Buildings Challenge. [Paper on OpenReview](https://openreview.net/forum?id=H3QYNyhOq5)
 
 **Status:** public, with the paper of the first round. All experiments have finished; `paper/` holds the paper submitted to the first round. The competition's rules ask that code shared publicly while the competition runs (until 15 January 2027) also be shared on Kaggle, so the same files are in the Kaggle dataset [`asteriospanoras/supervisory-layer-hvac`](https://www.kaggle.com/datasets/asteriospanoras/supervisory-layer-hvac), announced in the competition's forum ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)).
 
